@@ -6,13 +6,94 @@
     <title>Document</title>
 </head>
 <body>
+    <h2>Audio Tag Example</h2>
+      <audio 
+      controls 
+      autoplay 
+      loop 
+      muted>
+      <!--audio element, 
+      attribute:controls add control panel, 
+      autoplay make audio play automatically,
+      loop make audio repeat after end,
+      muted make audio mute by default-->
+        <source  src="doc\file_example_MP3_1MG.mp3" type="audio/mp3"/>
+        <!--source element allow for multipe audio types,
+        src is the location or path of audio-->
+      </audio>
+      <br><hr>
+
+    <h2>Video Tag Example</h2>
+      <video 
+      controls 
+      autoplay 
+      loop 
+      poster="images/universe.png" 
+      width="500"><!--poster adds the image on video as thumbnail-->
+        <source src="doc\file_example_MP4_640_3MG.mp4" type="video/mp4"/>
+      </video>
+      <br><hr>
+
+      <h2>Iframe Example of Google Maps</h2><!--iframe:inline frame, allow web page inside webpage-->
+      <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.76727426308!2d73.80039747501606!3d18.629534582485334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f131!3m3!1m2!1s0x3bc2b84e2c31d847%3A0x1f969a1741809589!2sPCMC%20Metro%20Station!5e0!3m2!1sen!2sin!4v1798018493843!5m2!1sen!2sin" 
+      width="600" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="strict-origin-when-cross-origin">
+      </iframe><!-- we have embed mpas in webpage-->
+      <br><hr>
+
+      <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.206149949233!2d73.85054987910118!3d18.51958403764155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f131!3m3!1m2!1s0x3bc2c1e2226b7b11%3A0xa4bb8106175ca68b!2sShaniwar%20Wada!5e0!3m2!1sen!2sin!4v1798019110934!5m2!1sen!2sin" 
+      width="600" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+      <br><hr>
+
+      <h2>Iframe Example of Youtube Videos</h2>
+      <iframe 
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/B6qpHPLupPw?si=8CJxd9jNmQBo0thn" 
+      title="YouTube video player" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+      allowfullscreen>
+      </iframe><!--we have embed youtube video in webpage-->
+      <br><hr>
+
+      <iframe 
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/wGBKI6B945w?si=K1afLS-NOqVWixYG" 
+      title="YouTube video player" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+      allowfullscreen>
+      </iframe>
+      <br><hr>
+
+      <h2>Iframe Example of embed pdf</h2>
+      <iframe src="doc\file-example_PDF_500_kB.pdf" width="100%" height="400"></iframe><!--it add pdf page inn webpage-->
+      <br><hr>
+      <h2>Iframe Example of Input types</h2>
+      <iframe src="input_types.html" width="100%" height="500px"></iframe>
+      <br><hr>
+
     <picture>
-        <img src="images/universe.png" alt="Universe image">
+        <img src="images/universe.png" alt="Universe image"><!--it adds image file in webpage-->
     </picture>
 
-    <figure>
+    <figure><!--if we want to add image for information and its description by figcaption-->
         <img src="images/anime.png" alt="Beyblade image">
-        <figcaption>Anime Beyblade image</figcaption>
+        <figcaption>Anime Beyblade image</figcaption><
     </figure>
 </body>
 </html>
